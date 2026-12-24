@@ -1,6 +1,10 @@
 # Changelog
 
-## [Unreleased] (v3.0.0)
+## [Released] (v3.0.0)
+
+### 🔧 Changes
+- Version 3.0.0 (`did-crypto-sdk-server-3.0.0.jar`), the crypto SDK used by the OpenDID 3.0 servers
+- The release workflow uses the `V3.0.0` tag, lists each commit on a separate line, and calculates SHA-256 from the uploaded JAR
 
 ### 🐛 Bug Fixes
 
