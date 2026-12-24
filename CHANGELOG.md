@@ -1,5 +1,16 @@
 # Changelog
 
+## [Released] (v3.0.0)
+
+### 🔧 Changes
+- Version 3.0.0 (`did-crypto-sdk-server-3.0.0.jar`), the crypto SDK used by the OpenDID 3.0 servers
+- The release workflow uses the `V3.0.0` tag, lists each commit on a separate line, and calculates SHA-256 from the uploaded JAR
+
+### 🐛 Bug Fixes
+
+- ECDH Shared Secret Length
+    - `CryptoUtils.generateSharedSecret` now always returns the field-size (32-byte) X coordinate; a leading 0x00 was dropped before, so about 1 in 256 secrets were 31 bytes
+
 ## v2.0.0 (2025-05-26)
 
 ### 🚀 New Features
